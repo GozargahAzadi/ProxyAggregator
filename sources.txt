@@ -1,0 +1,37 @@
+# Public proxy-config sources. Format: URL  weight(1-10)  name
+# Higher weight = upstream-tested / ranked / Iran-focused feeds first.
+# Only publicly released configs. Dead sources are reported in health.json.
+
+# --- Upstream-tested / ranked ---
+https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/All_Configs_Sub.txt 8 nyeinkokoaung
+https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt 9 alirewa-sub1
+https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt 8 alirewa-sub2
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt 9 matinghanbari-super
+https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt 8 barabama-freenodes
+https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt 8 4n0nymou3
+https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt 7 roosterkid
+https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt 7 ermaozi
+
+# --- Iran-focused / telegram collectors ---
+https://raw.githubusercontent.com/Stinsonysm/GO_V2rayCollector/refs/heads/main/mixed_iran.txt 8 stinsonysm-iran
+https://raw.githubusercontent.com/yezige/TVC/main/subscriptions/xray/normal/mix 8 yezige-tvc
+https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed 7 surfboard-tgparse
+https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/refs/heads/main/sub/mix 7 mhditaheri
+https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/SSTime 7 nirevil
+https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt 7 peasoft
+https://raw.githubusercontent.com/iampedii/whitedns-sub/main/base64.txt 6 iampedii-whitedns
+
+# --- Large mixed aggregators ---
+https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt 7 barry-far
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt 6 solispirit
+https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt 6 aliilapro
+https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/main/configs/Vless.txt 6 argh94-vless
+https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt 5 mahdibland
+https://raw.githubusercontent.com/mheidari98/.proxy/main/all 5 mheidari98
+https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt 6 alirewa-all
+
+# --- Protocol-specific / smaller ---
+https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.txt 6 mahdibland-ss
+https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/vless 6 surfboard-vless
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all 5 awesome-vpn
+https://raw.githubusercontent.com/hans-thomas/v2ray-subscription/refs/heads/master/servers.txt 5 hans-thomas

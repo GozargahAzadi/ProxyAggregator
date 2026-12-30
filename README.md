@@ -1,109 +1,91 @@
-# ProxyAggregator
+# ProxyAggregator — GozargahAzadi
 
-A fully automated proxy configuration aggregator that runs on GitHub Actions — no VPS, no database, no permanently running server. Collects public proxy configs, deduplicates them by connection-relevant identity, verifies through-proxy connectivity using a pinned Xray-core binary, and publishes categorized feeds.
+> **English summary:** Automated aggregator of publicly released proxy
+> configs. Every 30 minutes GitHub Actions collects configs from ~26
+> public sources, deduplicates them, ranks them mainly by proximity of
+> the server country to Iran, and publishes **only configs that passed a
+> real through-proxy health test** (batch Xray-core). Every published
+> config's remark is `GozargahAzadi`. Outputs are categorized by
+> protocol and by country.
 
-## Features
+تجمیع‌کننده خودکار کانفیگ‌های عمومی پروکسی؛ بدون سرور و دیتابیس، فقط
+روی GitHub Actions. هر ۳۰ دقیقه از حدود ۲۶ منبع عمومی کانفیگ جمع می‌شود،
+تکراری‌ها حذف می‌شوند، رتبه‌بندی عمدتاً بر اساس **نزدیکی کشور سرور به
+ایران** است و فقط کانفیگ‌هایی منتشر می‌شوند که **تست سلامت واقعی**
+(عبور ترافیک از داخل پروکسی با Xray-core) را پاس کرده باشند. ریمارک همه
+کانفیگ‌های منتشرشده `GozargahAzadi` است.
 
-- **Collect** from multiple public HTTP/HTTPS feeds
-- **Parse** VLESS, VMess, Trojan, Shadowsocks, Hysteria2 configs
-- **Deduplicate** using CDN-aware fingerprints
-- **Verify** with real through-proxy HTTP requests via Xray-core (3 rounds)
-- **Categorize** into `all`, `verified`, `fast`, `secure` buckets
-- **Export** to plain text, base64 subscriptions, JSON indexes
-- **Publish** via rolling-squash commits (O(1) git history growth)
+## لینک سابسکریپشن
 
-## Requirements
+لینک اصلی (بهترین‌ها، base64، سازگار با Hiddify و v2rayNG و Nekoray):
 
-- Python 3.12+ (core logic uses only standard library; Xray-core binary for L3 verification)
-- Git
-- GitHub repository with push access
+```
+https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/sub.txt
+```
 
-## Quick Start
+| فایل | محتوا |
+|---|---|
+| `sub.txt` | سابسکریپشن اصلی؛ حدود ۳۰۰ کانفیگ برتر سالم |
+| `best.txt` | ۱۰۰ کانفیگ برتر (متن ساده) |
+| `all.txt` / `all_base64.txt` | همه کانفیگ‌های سالم این دور |
+| `protocols/vless.txt` و… | جدا بر اساس پروتکل: vless، vmess، trojan، shadowsocks، socks و `reality` (هرکدام نسخه `_base64` هم دارد) |
+| `countries/TR.txt` و… | جدا بر اساس کشور سرور، مثل `TR` ترکیه، `AE` امارات، `DE` آلمان (هرکدام نسخه `_base64` هم دارد) |
+| `index.json` | آمار: تعداد سالم‌ها، پروتکل‌ها، کشورها |
+| `health.json` | گزارش هر اجرا: سلامت منابع، تعداد تست‌شده/پاس‌شده، خطاها |
+
+مسیرهای قدیمی (`all/configs.txt`، `top100.txt` و `protocols/*.txt`) هم
+حفظ شده‌اند تا لینک‌های قبلی نشکنند.
+
+## چطور کار می‌کند؟
+
+1. **جمع‌آوری:** منابع در فایل [`sources.txt`](sources.txt) با وزن اعتماد
+   تعریف شده‌اند؛ اولویت با فیدهای تست‌شده/رتبه‌بندی‌شده بالادستی و
+   جمع‌کننده‌های تلگرامی است. فقط کانفیگ‌هایی که صاحبشان عمومی منتشر
+   کرده‌اند.
+2. **پاک‌سازی و حذف تکراری:** پارس همه پروتکل‌ها (VLESS، VMess، Trojan،
+   Shadowsocks، Hysteria2، TUIC، SOCKS)، اعتبارسنجی ساختاری و
+   فینگرپرینت بر اساس پارامترهای واقعی اتصال (نه ریمارک).
+3. **رتبه‌بندی:** نزدیکی کشور سرور به ایران مهم‌ترین عامل است؛ بعد وزن
+   منبع، دیده‌شدن در چند منبع، تازگی و امنیت (Reality/TLS). کشور از
+   روی IP سرور با کش تعیین می‌شود. چون تست روی رانر گیت‌هاب (آمریکا)
+   انجام می‌شود، latency اندازه‌گیری‌شده وزن کمی دارد.
+4. **تست سلامت واقعی و سبک:** در هر اجرا حداکثر حدود ۵۵۰ نامزد برتر
+   (به‌علاوه سالم‌های قبلی برای تست مجدد) به‌صورت دسته‌ای با یک پروسه
+   Xray برای هر دسته ۴۰تایی تست می‌شوند؛ یک دور، تایم‌اوت کوتاه.
+   **فقط پاس‌شده‌ها منتشر می‌شوند** و نتیجه تست منتشرشده حداکثر ۶ ساعت
+   قدیمی است.
+5. **هرگز خالی نمی‌شود:** استخر کانفیگ‌ها در `state.json` نگه داشته
+   می‌شود؛ اگر یک اجرا fail شود یا سالم‌ها خیلی کم شوند، خروجی سالم
+   قبلی دست‌نخورده می‌ماند و خطا در `health.json` ثبت می‌شود.
+
+بودجه Actions: اجرا هر ۳۰ دقیقه و هر اجرا حدود ۱ تا ۲ دقیقه؛ تست‌های
+واحد فقط هنگام تغییر کد اجرا می‌شوند و کامیت خروجی فقط وقتی محتوا عوض
+شده باشد زده می‌شود.
+
+## محدودیت‌ها (صادقانه)
+
+- **Hysteria2 و TUIC منتشر نمی‌شوند:** چون با Xray قابل تست واقعی
+  نیستند و قانون این مخزن این است که کانفیگ تست‌نشده منتشر نشود.
+  تعدادشان در `health.json` (`untestable_excluded`) گزارش می‌شود.
+- کشور سرور از روی IP تعیین می‌شود؛ برای کانفیگ‌های پشت CDN ممکن است
+  کشور لبه CDN باشد، نه سرور واقعی.
+- سالم‌بودن یعنی «از رانر گیت‌هاب کار کرد»؛ ممکن است از داخل ایران یا
+  اپراتور شما کار نکند. کانفیگ‌های عمومی را ناامن فرض کنید: اپراتور
+  سرور می‌تواند متادیتای اتصال شما را ببیند و کانفیگ هر لحظه ممکن است
+  قطع شود. برای کار حساس استفاده نکنید.
+- منابع و کانفیگ‌ها متعلق به منتشرکنندگان عمومی آن‌ها هستند؛ این مخزن
+  فقط تجمیع و تست می‌کند.
+
+## توسعه
 
 ```bash
-# Run locally (dry-run mode)
-python -m proxy_aggregator.aggregate --dry-run
-
-# Run full pipeline
-python -m proxy_aggregator.aggregate --out .
-
-# Run tests
-python -m pytest proxy_aggregator/tests/ -v
+python3 -m unittest discover -s tests -v   # تست‌ها (فقط stdlib)
+python3 -m aggregator.main --out . --sources sources.txt --xray .cache/xray
 ```
 
-## GitHub Actions
+کد اصلی فقط با کتابخانه استاندارد پایتون ۳٫۱۲ نوشته شده؛ باینری
+Xray-core در ورک‌فلو با نسخه پین‌شده و بررسی SHA256 دانلود و کش می‌شود.
 
-Push to `main` triggers the workflow automatically. Schedule runs every 15 minutes.
+## مجوز
 
-```yaml
-.on:
-  schedule:
-    - cron: '*/15 * * * *'
-  workflow_dispatch:
-    inputs:
-      force:
-        description: 'Force run'
-        required: false
-        default: 'false'
-```
-
-## Output Structure
-
-```
-all/           Full deduplicated collection
-verified/      Passed all 3 verification rounds
-fast/          Verified with median latency < 800ms
-secure/        Verified with forward secrecy
-protocols/     Split by protocol type
-top100.txt     Fastest 100 verified configs
-index.json     Machine-readable metadata
-health.json    Source health and cascade statistics
-state.json     Rolling yield history
-```
-
-## Environment Variables
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `AGG_CONN_TIMEOUT` | 10 | Source connection timeout (seconds) |
-| `AGG_READ_TIMEOUT` | 30 | Source read timeout (seconds) |
-| `AGG_MAX_SIZE` | 10000000 | Max response size (bytes) |
-| `VERIFY_CONNECT_TIMEOUT_MS` | 5000 | Verify connect timeout (ms) |
-| `VERIFY_REQUEST_TIMEOUT_MS` | 8000 | Verify request timeout (ms) |
-| `VERIFY_ROUNDS` | 3 | Number of verification rounds |
-| `VERIFY_FAST_MS` | 800 | Fast threshold (ms) |
-
-## Limitations
-
-- **GeoIP** — country classification requires an external MaxMind database (optional in future)
-- **No Clash/Sing-box export** — YAML/JSON client configs need additional converters
-- **Hysteria2 verification unsupported** — QUIC (UDP) cannot be tested via HTTP tunnel; configs are structurally checked but never marked as `verified`
-- **Runner-dependent** — verification results reflect the network conditions of the GitHub Actions runner (US-based by default), not your local geography
-
-## Project Structure
-
-```
-proxy_aggregator/
-├── __init__.py          # Package marker
-├── __main__.py          # Entry point
-├── models.py            # Data models (ConfigItem, SourceResult, RunSummary)
-├── parsers.py           # Protocol detection, parsing, normalization
-├── sources.py           # Source fetching with retries
-├── dedup.py             # Fingerprint-based deduplication
-├── verification.py      # Through-proxy verification via Xray-core + stdlib fallback
-├── ranking.py           # Latency-based ranking
-├── exporters.py         # Output file generation
-├── aggregate.py         # Main pipeline orchestration
-└── tests/               # Test suite (100+ tests)
-    ├── test_models.py
-    ├── test_parsers.py
-    ├── test_sources.py
-    ├── test_dedup.py
-    ├── test_verification.py
-    ├── test_ranking.py
-    └── test_exporters.py
-```
-
-## License
-
-MIT
+MIT — فایل [LICENSE](LICENSE).
