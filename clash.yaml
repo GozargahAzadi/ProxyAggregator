@@ -1,0 +1,686 @@
+mixed-port: 7890
+allow-lan: false
+mode: "rule"
+log-level: "info"
+proxies:
+  - name: "GozargahAzadi 🇹🇲 TM #1"
+    server: "212.60.154.8"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇹🇲 TM #2"
+    server: "212.60.154.7"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GozargahAzadi 🇹🇲 TM #3"
+    server: "212.60.154.7"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GozargahAzadi 🇦🇪 AE #4"
+    server: "185.253.116.84"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "19e85cce-23f3-4a4b-b28d-56104bf245a3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4"
+      short-id: "22c4396bd4bc"
+  - name: "GozargahAzadi 🇸🇦 SA #5"
+    server: "130.94.57.31"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "418e46e0-288d-46d2-9d81-fcc8474ab52c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc"
+      short-id: "e268aaad66c7383e"
+  - name: "GozargahAzadi 🇧🇬 BG #6"
+    server: "195.123.226.21"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "6589c320-db68-43cd-a273-b46299bab355"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "gateway.icloud.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo"
+      short-id: "77bb0d07bddbc832"
+  - name: "GozargahAzadi 🇪🇬 EG #7"
+    server: "87.83.235.15"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇷🇴 RO #8"
+    server: "194.242.46.101"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "buchacloud.msemse.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE"
+      short-id: "15a718e184b318cd"
+  - name: "GozargahAzadi 🇭🇺 HU #9"
+    server: "87.229.35.7"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GozargahAzadi 🇵🇱 PL #10"
+    server: "81.90.17.116"
+    port: 777
+    udp: true
+    type: "vless"
+    uuid: "3716f057-f2d3-4924-8998-7a5729af7304"
+    tls: true
+    servername: "it.nvidia.com"
+    reality-opts:
+      public-key: "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU"
+      short-id: "8a0cce76"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "GozargahAzadi 🇬🇷 GR #11"
+    server: "82.47.179.17"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇱🇻 LV #12"
+    server: "195.123.213.218"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "d59ebc9b-7dbb-4794-a033-c6688b986d70"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw"
+      short-id: "3893b2c91ed5b2e3"
+  - name: "GozargahAzadi 🇺🇦 UA #13"
+    server: "217.12.210.29"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "ea536de8-b654-44f4-b5f4-64f21d4c74a4"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I"
+      short-id: "7c6ddbd9d5a814ad"
+  - name: "GozargahAzadi 🇸🇰 SK #14"
+    server: "178.83.150.8"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇸🇰 SK #15"
+    server: "178.83.150.6"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇲🇩 MD #16"
+    server: "195.20.19.203"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "0bffd813-8ab5-490d-8a75-681661ca5481"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s"
+      short-id: "5b98ad2859b5669b"
+  - name: "GozargahAzadi 🇩🇪 DE #17"
+    server: "195.252.179.56"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "2af1d1f7-aabf-0004-9827-2a5d263bd59e"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "key-master-saver.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
+      short-id: "1c3e8241a8743df9"
+  - name: "GozargahAzadi 🇦🇹 AT #18"
+    server: "154.47.19.26"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇩🇪 DE #19"
+    server: "152.53.236.182"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "711c018e-2692-4aa8-93f3-544d83fcd16c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs"
+      short-id: "7a76f3c4b9dd"
+  - name: "GozargahAzadi 🇩🇪 DE #20"
+    server: "45.132.245.195"
+    port: 31012
+    udp: true
+    type: "vless"
+    uuid: "f50c6965-df53-46fb-8015-bb7633af6835"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "0gn5xUYhgS8PJZGSuJDhT3jNchLO4d0HN0a3r3mXEXw"
+      short-id: "73c3c657"
+  - name: "GozargahAzadi 🇩🇪 DE #21"
+    server: "31.76.27.151"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "31e19abc-cfda-4368-a80a-ea3429559668"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "fzaq3JkJ6ULM9l1hlzzUFylSiUEmhMJTCIPujyF4_jY"
+      short-id: "4c127fd284c9fc"
+  - name: "GozargahAzadi 🇱🇻 LV #22"
+    server: "72.56.53.26"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "status74.killershop.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8"
+      short-id: "1b2a3f"
+  - name: "GozargahAzadi 🇸🇪 SE #23"
+    server: "79.108.164.182"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "12f2c5df-affe-48f1-bd49-614288282dd1"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "swe.srv.hiddenmedia.pw"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00"
+      short-id: "e496f788cd4b7402"
+  - name: "GozargahAzadi 🇩🇪 DE #25"
+    server: "31.77.10.49"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "ec602fad-a5af-4b6f-91d0-977bf97b1d2f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.nvidia.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE"
+      short-id: "b7f1063a40"
+  - name: "GozargahAzadi 🇩🇪 DE #26"
+    server: "158.173.140.8"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇩🇪 DE #28"
+    server: "50.117.15.225"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "67eb6b17-7797-4ded-bf52-423c4c5f6cbd"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.foxsports.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
+      short-id: "91af08b1ce1f"
+  - name: "GozargahAzadi 🇵🇱 PL #30"
+    server: "151.115.96.84"
+    port: 6748
+    udp: true
+    type: "vless"
+    uuid: "859b7d71-a9fc-4234-8e03-42eb876a170a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "culpavd.net"
+    reality-opts:
+      public-key: "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM"
+      short-id: "8c01e365"
+  - name: "GozargahAzadi 🇸🇪 SE #31"
+    server: "62.93.166.150"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GozargahAzadi 🇩🇰 DK #32"
+    server: "31.77.118.17"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇸🇪 SE #33"
+    server: "45.159.13.17"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇵🇱 PL #34"
+    server: "151.115.96.84"
+    port: 6748
+    udp: true
+    type: "vless"
+    uuid: "859b7d71-a9fc-4234-8e03-42eb876a170a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "culpavd.net"
+    reality-opts:
+      public-key: "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM"
+      short-id: "8c01e365"
+  - name: "GozargahAzadi 🇵🇱 PL #35"
+    server: "81.90.17.116"
+    port: 777
+    udp: true
+    type: "vless"
+    uuid: "3716f057-f2d3-4924-8998-7a5729af7304"
+    tls: true
+    servername: "it.nvidia.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU"
+      short-id: "8a0cce76"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "GozargahAzadi 🇧🇪 BE #37"
+    server: "82.152.192.207"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇧🇪 BE #38"
+    server: "82.152.192.183"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇨🇿 CZ #40"
+    server: "91.146.124.16"
+    port: 52014
+    udp: true
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "GozargahAzadi 🇧🇪 BE #41"
+    server: "be1.vpnjantit.com"
+    port: 8443
+    udp: true
+    type: "trojan"
+    password: "hgjkkjk66-vpnjantit.com"
+    tls: true
+  - name: "GozargahAzadi 🇩🇰 DK #42"
+    server: "31.77.118.6"
+    port: 11371
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇫🇷 FR #43"
+    server: "46.105.222.153"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇫🇷 FR #44"
+    server: "46.105.222.157"
+    port: 1270
+    udp: true
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "GozargahAzadi 🇩🇪 DE #45"
+    server: "64.188.91.137"
+    port: 36443
+    udp: true
+    type: "vless"
+    uuid: "f9f26b6f-f237-46f6-9eab-fc348c913f4f"
+    tls: true
+    servername: "plpl4354.skiki.pro"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE"
+      short-id: "e0209def94ae5fa0"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "pl11grpc1212aa410b"
+  - name: "GozargahAzadi 🇵🇱 PL #47"
+    server: "151.115.96.84"
+    port: 6748
+    udp: true
+    type: "vless"
+    uuid: "859b7d71-a9fc-4234-8e03-42eb876a170a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "culpavd.net"
+    reality-opts:
+      public-key: "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM"
+      short-id: "8c01e365"
+  - name: "GozargahAzadi 🇷🇺 RU #48"
+    server: "193.233.89.39"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "31cd4fca-b4bd-4434-871d-7832dc7f5482"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "biliberda.spectrus.space"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg"
+      short-id: "0b51ddf12911312d"
+  - name: "GozargahAzadi 🇳🇱 NL #49"
+    server: "198.105.112.30"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "6e625826-8d8e-41d5-b661-159db01fc30c"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
+    reality-opts:
+      public-key: "J-YB9xKOF8dI1qha6Hyjpm9XUOcxb87RqGlqncgy3zU"
+      short-id: "f40f9a1f47ea4429"
+  - name: "GozargahAzadi 🇷🇺 RU #50"
+    server: "45.8.146.172"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.logitech.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
+      short-id: "f78bf48629ccc913"
+  - name: "GozargahAzadi 🇬🇧 GB #52"
+    server: "57.128.159.177"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "0574bf4a-8d71-4eb0-898c-e0505d2bcd06"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k"
+      short-id: "91caff7495c0"
+  - name: "GozargahAzadi 🇮🇹 IT #53"
+    server: "bl2-mwscloud.msemse.ru"
+    port: 443
+    udp: true
+    type: "vless"
+    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "bl2-mwscloud.msemse.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4"
+      short-id: "165392389d994467"
+  - name: "GozargahAzadi 🇨🇭 CH #54"
+    server: "185.103.164.69"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    tls: true
+    servername: "ch3.skskks.top"
+    reality-opts:
+      public-key: "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY"
+      short-id: "81628ceb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "GozargahAzadi 🇨🇭 CH #55"
+    server: "185.103.164.69"
+    port: 8443
+    udp: true
+    type: "vless"
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    tls: true
+    servername: "ch3.skskks.top"
+    reality-opts:
+      public-key: "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY"
+      short-id: "81628ceb"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: ""
+proxy-groups:
+  - name: "GozargahAzadi"
+    type: "url-test"
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    proxies:
+      - "GozargahAzadi 🇹🇲 TM #1"
+      - "GozargahAzadi 🇹🇲 TM #2"
+      - "GozargahAzadi 🇹🇲 TM #3"
+      - "GozargahAzadi 🇦🇪 AE #4"
+      - "GozargahAzadi 🇸🇦 SA #5"
+      - "GozargahAzadi 🇧🇬 BG #6"
+      - "GozargahAzadi 🇪🇬 EG #7"
+      - "GozargahAzadi 🇷🇴 RO #8"
+      - "GozargahAzadi 🇭🇺 HU #9"
+      - "GozargahAzadi 🇵🇱 PL #10"
+      - "GozargahAzadi 🇬🇷 GR #11"
+      - "GozargahAzadi 🇱🇻 LV #12"
+      - "GozargahAzadi 🇺🇦 UA #13"
+      - "GozargahAzadi 🇸🇰 SK #14"
+      - "GozargahAzadi 🇸🇰 SK #15"
+      - "GozargahAzadi 🇲🇩 MD #16"
+      - "GozargahAzadi 🇩🇪 DE #17"
+      - "GozargahAzadi 🇦🇹 AT #18"
+      - "GozargahAzadi 🇩🇪 DE #19"
+      - "GozargahAzadi 🇩🇪 DE #20"
+      - "GozargahAzadi 🇩🇪 DE #21"
+      - "GozargahAzadi 🇱🇻 LV #22"
+      - "GozargahAzadi 🇸🇪 SE #23"
+      - "GozargahAzadi 🇩🇪 DE #25"
+      - "GozargahAzadi 🇩🇪 DE #26"
+      - "GozargahAzadi 🇩🇪 DE #28"
+      - "GozargahAzadi 🇵🇱 PL #30"
+      - "GozargahAzadi 🇸🇪 SE #31"
+      - "GozargahAzadi 🇩🇰 DK #32"
+      - "GozargahAzadi 🇸🇪 SE #33"
+      - "GozargahAzadi 🇵🇱 PL #34"
+      - "GozargahAzadi 🇵🇱 PL #35"
+      - "GozargahAzadi 🇧🇪 BE #37"
+      - "GozargahAzadi 🇧🇪 BE #38"
+      - "GozargahAzadi 🇨🇿 CZ #40"
+      - "GozargahAzadi 🇧🇪 BE #41"
+      - "GozargahAzadi 🇩🇰 DK #42"
+      - "GozargahAzadi 🇫🇷 FR #43"
+      - "GozargahAzadi 🇫🇷 FR #44"
+      - "GozargahAzadi 🇩🇪 DE #45"
+      - "GozargahAzadi 🇵🇱 PL #47"
+      - "GozargahAzadi 🇷🇺 RU #48"
+      - "GozargahAzadi 🇳🇱 NL #49"
+      - "GozargahAzadi 🇷🇺 RU #50"
+      - "GozargahAzadi 🇬🇧 GB #52"
+      - "GozargahAzadi 🇮🇹 IT #53"
+      - "GozargahAzadi 🇨🇭 CH #54"
+      - "GozargahAzadi 🇨🇭 CH #55"
+  - name: "PROXY"
+    type: "select"
+    proxies:
+      - "GozargahAzadi"
+      - "GozargahAzadi 🇹🇲 TM #1"
+      - "GozargahAzadi 🇹🇲 TM #2"
+      - "GozargahAzadi 🇹🇲 TM #3"
+      - "GozargahAzadi 🇦🇪 AE #4"
+      - "GozargahAzadi 🇸🇦 SA #5"
+      - "GozargahAzadi 🇧🇬 BG #6"
+      - "GozargahAzadi 🇪🇬 EG #7"
+      - "GozargahAzadi 🇷🇴 RO #8"
+      - "GozargahAzadi 🇭🇺 HU #9"
+      - "GozargahAzadi 🇵🇱 PL #10"
+      - "GozargahAzadi 🇬🇷 GR #11"
+      - "GozargahAzadi 🇱🇻 LV #12"
+      - "GozargahAzadi 🇺🇦 UA #13"
+      - "GozargahAzadi 🇸🇰 SK #14"
+      - "GozargahAzadi 🇸🇰 SK #15"
+      - "GozargahAzadi 🇲🇩 MD #16"
+      - "GozargahAzadi 🇩🇪 DE #17"
+      - "GozargahAzadi 🇦🇹 AT #18"
+      - "GozargahAzadi 🇩🇪 DE #19"
+      - "GozargahAzadi 🇩🇪 DE #20"
+      - "GozargahAzadi 🇩🇪 DE #21"
+      - "GozargahAzadi 🇱🇻 LV #22"
+      - "GozargahAzadi 🇸🇪 SE #23"
+      - "GozargahAzadi 🇩🇪 DE #25"
+      - "GozargahAzadi 🇩🇪 DE #26"
+      - "GozargahAzadi 🇩🇪 DE #28"
+      - "GozargahAzadi 🇵🇱 PL #30"
+      - "GozargahAzadi 🇸🇪 SE #31"
+      - "GozargahAzadi 🇩🇰 DK #32"
+      - "GozargahAzadi 🇸🇪 SE #33"
+      - "GozargahAzadi 🇵🇱 PL #34"
+      - "GozargahAzadi 🇵🇱 PL #35"
+      - "GozargahAzadi 🇧🇪 BE #37"
+      - "GozargahAzadi 🇧🇪 BE #38"
+      - "GozargahAzadi 🇨🇿 CZ #40"
+      - "GozargahAzadi 🇧🇪 BE #41"
+      - "GozargahAzadi 🇩🇰 DK #42"
+      - "GozargahAzadi 🇫🇷 FR #43"
+      - "GozargahAzadi 🇫🇷 FR #44"
+      - "GozargahAzadi 🇩🇪 DE #45"
+      - "GozargahAzadi 🇵🇱 PL #47"
+      - "GozargahAzadi 🇷🇺 RU #48"
+      - "GozargahAzadi 🇳🇱 NL #49"
+      - "GozargahAzadi 🇷🇺 RU #50"
+      - "GozargahAzadi 🇬🇧 GB #52"
+      - "GozargahAzadi 🇮🇹 IT #53"
+      - "GozargahAzadi 🇨🇭 CH #54"
+      - "GozargahAzadi 🇨🇭 CH #55"
+rules:
+  - "MATCH,PROXY"

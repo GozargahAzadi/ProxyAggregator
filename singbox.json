@@ -1,0 +1,1031 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "PROXY",
+      "outbounds": [
+        "auto",
+        "GozargahAzadi 🇹🇲 TM #1",
+        "GozargahAzadi 🇹🇲 TM #2",
+        "GozargahAzadi 🇹🇲 TM #3",
+        "GozargahAzadi 🇦🇪 AE #4",
+        "GozargahAzadi 🇸🇦 SA #5",
+        "GozargahAzadi 🇧🇬 BG #6",
+        "GozargahAzadi 🇪🇬 EG #7",
+        "GozargahAzadi 🇷🇴 RO #8",
+        "GozargahAzadi 🇭🇺 HU #9",
+        "GozargahAzadi 🇵🇱 PL #10",
+        "GozargahAzadi 🇬🇷 GR #11",
+        "GozargahAzadi 🇱🇻 LV #12",
+        "GozargahAzadi 🇺🇦 UA #13",
+        "GozargahAzadi 🇸🇰 SK #14",
+        "GozargahAzadi 🇸🇰 SK #15",
+        "GozargahAzadi 🇲🇩 MD #16",
+        "GozargahAzadi 🇩🇪 DE #17",
+        "GozargahAzadi 🇦🇹 AT #18",
+        "GozargahAzadi 🇩🇪 DE #19",
+        "GozargahAzadi 🇩🇪 DE #20",
+        "GozargahAzadi 🇩🇪 DE #21",
+        "GozargahAzadi 🇱🇻 LV #22",
+        "GozargahAzadi 🇸🇪 SE #23",
+        "GozargahAzadi 🇩🇪 DE #25",
+        "GozargahAzadi 🇩🇪 DE #26",
+        "GozargahAzadi 🇩🇪 DE #28",
+        "GozargahAzadi 🇵🇱 PL #30",
+        "GozargahAzadi 🇸🇪 SE #31",
+        "GozargahAzadi 🇩🇰 DK #32",
+        "GozargahAzadi 🇸🇪 SE #33",
+        "GozargahAzadi 🇵🇱 PL #34",
+        "GozargahAzadi 🇵🇱 PL #35",
+        "GozargahAzadi 🇧🇪 BE #37",
+        "GozargahAzadi 🇧🇪 BE #38",
+        "GozargahAzadi 🇨🇿 CZ #40",
+        "GozargahAzadi 🇧🇪 BE #41",
+        "GozargahAzadi 🇩🇰 DK #42",
+        "GozargahAzadi 🇫🇷 FR #43",
+        "GozargahAzadi 🇫🇷 FR #44",
+        "GozargahAzadi 🇩🇪 DE #45",
+        "GozargahAzadi 🇵🇱 PL #47",
+        "GozargahAzadi 🇷🇺 RU #48",
+        "GozargahAzadi 🇳🇱 NL #49",
+        "GozargahAzadi 🇷🇺 RU #50",
+        "GozargahAzadi 🇬🇧 GB #52",
+        "GozargahAzadi 🇮🇹 IT #53",
+        "GozargahAzadi 🇨🇭 CH #54",
+        "GozargahAzadi 🇨🇭 CH #55"
+      ],
+      "default": "auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "GozargahAzadi 🇹🇲 TM #1",
+        "GozargahAzadi 🇹🇲 TM #2",
+        "GozargahAzadi 🇹🇲 TM #3",
+        "GozargahAzadi 🇦🇪 AE #4",
+        "GozargahAzadi 🇸🇦 SA #5",
+        "GozargahAzadi 🇧🇬 BG #6",
+        "GozargahAzadi 🇪🇬 EG #7",
+        "GozargahAzadi 🇷🇴 RO #8",
+        "GozargahAzadi 🇭🇺 HU #9",
+        "GozargahAzadi 🇵🇱 PL #10",
+        "GozargahAzadi 🇬🇷 GR #11",
+        "GozargahAzadi 🇱🇻 LV #12",
+        "GozargahAzadi 🇺🇦 UA #13",
+        "GozargahAzadi 🇸🇰 SK #14",
+        "GozargahAzadi 🇸🇰 SK #15",
+        "GozargahAzadi 🇲🇩 MD #16",
+        "GozargahAzadi 🇩🇪 DE #17",
+        "GozargahAzadi 🇦🇹 AT #18",
+        "GozargahAzadi 🇩🇪 DE #19",
+        "GozargahAzadi 🇩🇪 DE #20",
+        "GozargahAzadi 🇩🇪 DE #21",
+        "GozargahAzadi 🇱🇻 LV #22",
+        "GozargahAzadi 🇸🇪 SE #23",
+        "GozargahAzadi 🇩🇪 DE #25",
+        "GozargahAzadi 🇩🇪 DE #26",
+        "GozargahAzadi 🇩🇪 DE #28",
+        "GozargahAzadi 🇵🇱 PL #30",
+        "GozargahAzadi 🇸🇪 SE #31",
+        "GozargahAzadi 🇩🇰 DK #32",
+        "GozargahAzadi 🇸🇪 SE #33",
+        "GozargahAzadi 🇵🇱 PL #34",
+        "GozargahAzadi 🇵🇱 PL #35",
+        "GozargahAzadi 🇧🇪 BE #37",
+        "GozargahAzadi 🇧🇪 BE #38",
+        "GozargahAzadi 🇨🇿 CZ #40",
+        "GozargahAzadi 🇧🇪 BE #41",
+        "GozargahAzadi 🇩🇰 DK #42",
+        "GozargahAzadi 🇫🇷 FR #43",
+        "GozargahAzadi 🇫🇷 FR #44",
+        "GozargahAzadi 🇩🇪 DE #45",
+        "GozargahAzadi 🇵🇱 PL #47",
+        "GozargahAzadi 🇷🇺 RU #48",
+        "GozargahAzadi 🇳🇱 NL #49",
+        "GozargahAzadi 🇷🇺 RU #50",
+        "GozargahAzadi 🇬🇧 GB #52",
+        "GozargahAzadi 🇮🇹 IT #53",
+        "GozargahAzadi 🇨🇭 CH #54",
+        "GozargahAzadi 🇨🇭 CH #55"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "tag": "GozargahAzadi 🇹🇲 TM #1",
+      "server": "212.60.154.8",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇹🇲 TM #2",
+      "server": "212.60.154.7",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇹🇲 TM #3",
+      "server": "212.60.154.7",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇦🇪 AE #4",
+      "server": "185.253.116.84",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "19e85cce-23f3-4a4b-b28d-56104bf245a3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4",
+          "short_id": "22c4396bd4bc"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇸🇦 SA #5",
+      "server": "130.94.57.31",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "418e46e0-288d-46d2-9d81-fcc8474ab52c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc",
+          "short_id": "e268aaad66c7383e"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇧🇬 BG #6",
+      "server": "195.123.226.21",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
+          "short_id": "77bb0d07bddbc832"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇪🇬 EG #7",
+      "server": "87.83.235.15",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇷🇴 RO #8",
+      "server": "194.242.46.101",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "buchacloud.msemse.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE",
+          "short_id": "15a718e184b318cd"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇭🇺 HU #9",
+      "server": "87.229.35.7",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇵🇱 PL #10",
+      "server": "81.90.17.116",
+      "server_port": 777,
+      "type": "vless",
+      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+      "tls": {
+        "enabled": true,
+        "server_name": "it.nvidia.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU",
+          "short_id": "8a0cce76"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇬🇷 GR #11",
+      "server": "82.47.179.17",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇱🇻 LV #12",
+      "server": "195.123.213.218",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw",
+          "short_id": "3893b2c91ed5b2e3"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇺🇦 UA #13",
+      "server": "217.12.210.29",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "ea536de8-b654-44f4-b5f4-64f21d4c74a4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I",
+          "short_id": "7c6ddbd9d5a814ad"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇸🇰 SK #14",
+      "server": "178.83.150.8",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇸🇰 SK #15",
+      "server": "178.83.150.6",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇲🇩 MD #16",
+      "server": "195.20.19.203",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "0bffd813-8ab5-490d-8a75-681661ca5481",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s",
+          "short_id": "5b98ad2859b5669b"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #17",
+      "server": "195.252.179.56",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "2af1d1f7-aabf-0004-9827-2a5d263bd59e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "key-master-saver.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+          "short_id": "1c3e8241a8743df9"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇦🇹 AT #18",
+      "server": "154.47.19.26",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #19",
+      "server": "152.53.236.182",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "711c018e-2692-4aa8-93f3-544d83fcd16c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs",
+          "short_id": "7a76f3c4b9dd"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #20",
+      "server": "45.132.245.195",
+      "server_port": 31012,
+      "type": "vless",
+      "uuid": "f50c6965-df53-46fb-8015-bb7633af6835",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "apple.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "0gn5xUYhgS8PJZGSuJDhT3jNchLO4d0HN0a3r3mXEXw",
+          "short_id": "73c3c657"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #21",
+      "server": "31.76.27.151",
+      "server_port": 8443,
+      "type": "vless",
+      "uuid": "31e19abc-cfda-4368-a80a-ea3429559668",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fzaq3JkJ6ULM9l1hlzzUFylSiUEmhMJTCIPujyF4_jY",
+          "short_id": "4c127fd284c9fc"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇱🇻 LV #22",
+      "server": "72.56.53.26",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "status74.killershop.shop",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
+          "short_id": "1b2a3f"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇸🇪 SE #23",
+      "server": "79.108.164.182",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "12f2c5df-affe-48f1-bd49-614288282dd1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "swe.srv.hiddenmedia.pw",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00",
+          "short_id": "e496f788cd4b7402"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #25",
+      "server": "31.77.10.49",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "ec602fad-a5af-4b6f-91d0-977bf97b1d2f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.nvidia.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE",
+          "short_id": "b7f1063a40"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #26",
+      "server": "158.173.140.8",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #28",
+      "server": "50.117.15.225",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "67eb6b17-7797-4ded-bf52-423c4c5f6cbd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.foxsports.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY",
+          "short_id": "91af08b1ce1f"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇵🇱 PL #30",
+      "server": "151.115.96.84",
+      "server_port": 6748,
+      "type": "vless",
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "culpavd.net",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇸🇪 SE #31",
+      "server": "62.93.166.150",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇰 DK #32",
+      "server": "31.77.118.17",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇸🇪 SE #33",
+      "server": "45.159.13.17",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇵🇱 PL #34",
+      "server": "151.115.96.84",
+      "server_port": 6748,
+      "type": "vless",
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "culpavd.net",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇵🇱 PL #35",
+      "server": "81.90.17.116",
+      "server_port": 777,
+      "type": "vless",
+      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+      "tls": {
+        "enabled": true,
+        "server_name": "it.nvidia.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU",
+          "short_id": "8a0cce76"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇧🇪 BE #37",
+      "server": "82.152.192.207",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇧🇪 BE #38",
+      "server": "82.152.192.183",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇨🇿 CZ #40",
+      "server": "91.146.124.16",
+      "server_port": 52014,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇧🇪 BE #41",
+      "server": "be1.vpnjantit.com",
+      "server_port": 8443,
+      "type": "trojan",
+      "password": "hgjkkjk66-vpnjantit.com",
+      "tls": {
+        "enabled": true,
+        "server_name": "be1.vpnjantit.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇰 DK #42",
+      "server": "31.77.118.6",
+      "server_port": 11371,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇫🇷 FR #43",
+      "server": "46.105.222.153",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇫🇷 FR #44",
+      "server": "46.105.222.157",
+      "server_port": 1270,
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇩🇪 DE #45",
+      "server": "64.188.91.137",
+      "server_port": 36443,
+      "type": "vless",
+      "uuid": "f9f26b6f-f237-46f6-9eab-fc348c913f4f",
+      "tls": {
+        "enabled": true,
+        "server_name": "plpl4354.skiki.pro",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gtsVR-K3WxOSWCM6LtydGQjrEZUVWy1A6vDyIqbogCE",
+          "short_id": "e0209def94ae5fa0"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "pl11grpc1212aa410b"
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇵🇱 PL #47",
+      "server": "151.115.96.84",
+      "server_port": 6748,
+      "type": "vless",
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "culpavd.net",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇷🇺 RU #48",
+      "server": "193.233.89.39",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "31cd4fca-b4bd-4434-871d-7832dc7f5482",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "biliberda.spectrus.space",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg",
+          "short_id": "0b51ddf12911312d"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇳🇱 NL #49",
+      "server": "198.105.112.30",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "6e625826-8d8e-41d5-b661-159db01fc30c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "J-YB9xKOF8dI1qha6Hyjpm9XUOcxb87RqGlqncgy3zU",
+          "short_id": "f40f9a1f47ea4429"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇷🇺 RU #50",
+      "server": "45.8.146.172",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.logitech.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+          "short_id": "f78bf48629ccc913"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇬🇧 GB #52",
+      "server": "57.128.159.177",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "0574bf4a-8d71-4eb0-898c-e0505d2bcd06",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k",
+          "short_id": "91caff7495c0"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇮🇹 IT #53",
+      "server": "bl2-mwscloud.msemse.ru",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bl2-mwscloud.msemse.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4",
+          "short_id": "165392389d994467"
+        }
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇨🇭 CH #54",
+      "server": "185.103.164.69",
+      "server_port": 8443,
+      "type": "vless",
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "tls": {
+        "enabled": true,
+        "server_name": "ch3.skskks.top",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY",
+          "short_id": "81628ceb"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "tag": "GozargahAzadi 🇨🇭 CH #55",
+      "server": "185.103.164.69",
+      "server_port": 8443,
+      "type": "vless",
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "tls": {
+        "enabled": true,
+        "server_name": "ch3.skskks.top",
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY",
+          "short_id": "81628ceb"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "final": "PROXY"
+  }
+}

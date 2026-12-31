@@ -1,11 +1,16 @@
 {
+  "AE": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/AE.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/AE_base64.txt"
+  },
   "AT": {
-    "count": 2,
+    "count": 1,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/AT.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/AT_base64.txt"
   },
   "BE": {
-    "count": 4,
+    "count": 3,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/BE.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/BE_base64.txt"
   },
@@ -15,7 +20,7 @@
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/BG_base64.txt"
   },
   "CH": {
-    "count": 5,
+    "count": 3,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/CH.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/CH_base64.txt"
   },
@@ -30,22 +35,22 @@
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DE_base64.txt"
   },
   "DK": {
-    "count": 1,
+    "count": 2,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DK.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DK_base64.txt"
   },
   "EG": {
-    "count": 2,
+    "count": 1,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/EG.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/EG_base64.txt"
   },
   "FI": {
-    "count": 3,
+    "count": 2,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FI.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FI_base64.txt"
   },
   "FR": {
-    "count": 1,
+    "count": 2,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FR.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FR_base64.txt"
   },
@@ -64,8 +69,23 @@
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/HU.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/HU_base64.txt"
   },
+  "IT": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/IT.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/IT_base64.txt"
+  },
+  "LV": {
+    "count": 2,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/LV.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/LV_base64.txt"
+  },
+  "MD": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/MD.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/MD_base64.txt"
+  },
   "NL": {
-    "count": 3,
+    "count": 1,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/NL.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/NL_base64.txt"
   },
@@ -80,7 +100,7 @@
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/RO_base64.txt"
   },
   "RU": {
-    "count": 3,
+    "count": 2,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/RU.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/RU_base64.txt"
   },
@@ -90,7 +110,7 @@
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SA_base64.txt"
   },
   "SE": {
-    "count": 2,
+    "count": 3,
     "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SE.txt",
     "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SE_base64.txt"
   },
