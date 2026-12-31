@@ -26,8 +26,23 @@ def _write(path: str, content: str) -> None:
         f.write(content)
 
 
+def _flag(cc: str) -> str:
+    if len(cc) != 2 or not cc.isalpha():
+        return "🌍"
+    return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in cc.upper())
+
+
+def remark_for(entry: dict) -> str:
+    """Remark with server location, e.g. 'GozargahAzadi 🇩🇪 DE'."""
+    cc = (entry.get("country") or "").upper()
+    if not cc or cc == "ZZ":
+        return REMARK
+    return f"{REMARK} {_flag(cc)} {cc}"
+
+
 def _links(entries: list[dict]) -> list[str]:
-    return [rewrite_remark(e["link"], e["protocol"]) for e in entries]
+    return [rewrite_remark(e["link"], e["protocol"], remark_for(e))
+            for e in entries]
 
 
 def _write_pair(out_dir: str, rel_base: str, entries: list[dict],

@@ -182,9 +182,12 @@ class TestExport(unittest.TestCase):
                 line = line.strip()
                 if line.startswith("vmess://"):
                     data = json.loads(base64.b64decode(line[8:]))
-                    self.assertEqual(data["ps"], "GozargahAzadi")
+                    self.assertEqual(data["ps"], "GozargahAzadi 🇹🇷 TR")
                 else:
-                    self.assertTrue(line.endswith("#GozargahAzadi"), line)
+                    import urllib.parse
+                    frag = urllib.parse.unquote(line.rsplit("#", 1)[1])
+                    self.assertRegex(
+                        frag, r"^GozargahAzadi .+ (DE|NL)$")
             index = json.load(open(os.path.join(d, "index.json")))
             self.assertEqual(index["countries"], {"DE": 1, "NL": 1, "TR": 1})
             self.assertEqual(index["protocols"]["reality"], 1)
