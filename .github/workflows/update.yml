@@ -1,0 +1,75 @@
+name: Update configs
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update.yml"
+      - "aggregator/**"
+      - "sources.txt"
+
+concurrency:
+  group: update-configs
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+env:
+  XRAY_VERSION: "v26.10.21"
+  XRAY_ZIP_SHA256: "0eec3ed4163c273d8c8bf821f7d219e257921cf584aa3fb970715e458e631978"
+  XRAY_BIN_SHA256: "a27e3f95ab6ce270956d0cecd32eda4686a811afc71c64a6a734a3dede14883e"
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache Xray-core
+        id: xray-cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/xray
+          key: xray-${{ env.XRAY_VERSION }}
+
+      - name: Download Xray-core (pinned + SHA256 verified)
+        if: steps.xray-cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p .cache
+          curl -fsSL --retry 3 --connect-timeout 15 --max-time 120 \
+            "https://github.com/XTLS/Xray-core/releases/download/${XRAY_VERSION}/Xray-linux-64.zip" \
+            -o .cache/Xray-linux-64.zip
+          echo "${XRAY_ZIP_SHA256}  .cache/Xray-linux-64.zip" | sha256sum -c -
+          unzip -q -o .cache/Xray-linux-64.zip xray -d .cache
+          chmod +x .cache/xray
+          rm -f .cache/Xray-linux-64.zip
+
+      - name: Verify Xray binary checksum
+        run: echo "${XRAY_BIN_SHA256}  .cache/xray" | sha256sum -c -
+
+      - name: Aggregate + health-test + publish outputs
+        env:
+          XRAY_BIN: .cache/xray
+        run: python3 -m aggregator.main --out . --sources sources.txt
+
+      - name: Commit only if outputs changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- sub.txt best.txt all.txt all_base64.txt top100.txt \
+            all protocols countries index.json health.json state.json
+          if git diff --cached --quiet; then
+            echo "No changes; nothing to commit."
+          else
+            git commit -m "chore: update healthy configs [auto-output]"
+            git push
+          fi
