@@ -66,6 +66,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- sub.txt best.txt all.txt all_base64.txt top100.txt \
+            clash.yaml singbox.json verified fast secure \
             all protocols countries index.json health.json state.json
           if git diff --cached --quiet; then
             echo "No changes; nothing to commit."
