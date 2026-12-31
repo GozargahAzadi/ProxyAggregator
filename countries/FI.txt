@@ -1,2 +1,1 @@
 vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@78.17.39.27:9443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=u_uo3UxJOOjVyAA_438Ao6Y9hnFQUgFxno_SqJWoOXE&sid=287769a7df6f6685&type=xhttp&path=/finland3-connect&mode=packet-up#GozargahAzadi%20%F0%9F%87%AB%F0%9F%87%AE%20FI
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&fp=chrome&host=fi1.detectivegame.world&mode=auto&path=%2Fxh&security=tls&sni=fi1.detectivegame.world&type=xhttp#GozargahAzadi%20%F0%9F%87%AB%F0%9F%87%AE%20FI
