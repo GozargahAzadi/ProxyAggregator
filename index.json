@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-12-31T15:31:44.750951+00:00",
+  "healthy": 58,
+  "tested": 550,
+  "passed": 58,
+  "protocols": {
+    "reality": 46,
+    "trojan": 1,
+    "vless": 47,
+    "vmess": 10
+  },
+  "countries": {
+    "DE": 13,
+    "PL": 5,
+    "IT": 5,
+    "NL": 5,
+    "BE": 5,
+    "CH": 4,
+    "TM": 3,
+    "FI": 3,
+    "SE": 2,
+    "RU": 2,
+    "AE": 1,
+    "RO": 1,
+    "BG": 1,
+    "UA": 1,
+    "GR": 1,
+    "HU": 1,
+    "CZ": 1,
+    "LV": 1,
+    "DK": 1,
+    "GB": 1,
+    "FR": 1
+  },
+  "subscription": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/sub.txt"
+}
