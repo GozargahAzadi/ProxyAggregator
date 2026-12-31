@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProxyAggregator — داشبورد زنده</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#0d0d0f;color:#eee;margin:0;padding:24px}
+  .wrap{max-width:760px;margin:auto}
+  h1{font-size:22px} .sub{color:#aaa}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+  .card{background:#17171b;border:1px solid #26262c;border-radius:14px;padding:16px}
+  .num{font-size:28px;font-weight:700;color:#ff8c1a}
+  .lbl{color:#aaa;font-size:13px;margin-top:4px}
+  table{width:100%;border-collapse:collapse;background:#17171b;border-radius:14px;overflow:hidden}
+  td,th{padding:10px 14px;text-align:right;border-bottom:1px solid #26262c}
+  a{color:#ff8c1a} code{direction:ltr;display:block;background:#17171b;padding:12px;border-radius:10px;overflow:auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🌍 ProxyAggregator — داشبورد زنده</h1>
+  <p class="sub">آمار مستقیم از <code style="display:inline;padding:2px 6px">health.json</code> و
+  <code style="display:inline;padding:2px 6px">index.json</code> همین مخزن خوانده می‌شود؛ هر ۳۰ دقیقه به‌روز.</p>
+  <div class="grid" id="cards"></div>
+  <h3>کشورها</h3>
+  <table id="countries"><tr><th>کشور</th><th>کانفیگ سالم</th></tr></table>
+  <h3>لینک سابسکریپشن</h3>
+  <code>https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/sub.txt</code>
+  <p class="sub" id="updated"></p>
+</div>
+<script>
+const RAW = "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/";
+async function main(){
+  const [health, index] = await Promise.all([
+    fetch(RAW+"health.json").then(r=>r.json()),
+    fetch(RAW+"index.json").then(r=>r.json())]);
+  const okSources = health.sources.filter(s=>!s.error).length;
+  const cards = [
+    [index.healthy, "کانفیگ سالم منتشرشده"],
+    [health.tested, "تست‌شده در اجرای آخر"],
+    [Math.round(health.pass_rate*100)+"%", "نرخ پاس تست سلامت"],
+    [okSources+"/"+health.sources.length, "منبع سالم"],
+    [index.tiers ? index.tiers.fast : "—", "سریع (زیر ۸۰۰ms)"],
+    [index.tiers ? index.tiers.secure : "—", "امن (TLS/Reality)"]];
+  document.getElementById("cards").innerHTML = cards.map(
+    ([n,l])=>`<div class="card"><div class="num">${n}</div><div class="lbl">${l}</div></div>`).join("");
+  const flag = cc => cc.length===2 ? String.fromCodePoint(...[...cc].map(c=>0x1F1E6+c.charCodeAt(0)-65)) : "🌍";
+  document.getElementById("countries").innerHTML += Object.entries(index.countries)
+    .map(([cc,n])=>`<tr><td>${flag(cc)} ${cc}</td><td>${n}</td></tr>`).join("");
+  document.getElementById("updated").textContent =
+    "آخرین به‌روزرسانی: " + new Date(index.updated_at).toLocaleString("fa-IR");
+}
+main().catch(e=>{document.getElementById("updated").textContent="خطا در خواندن آمار: "+e});
+</script>
+</body>
+</html>

@@ -8,6 +8,11 @@
 [![Tests](https://github.com/GozargahAzadi/ProxyAggregator/actions/workflows/tests.yml/badge.svg)](https://github.com/GozargahAzadi/ProxyAggregator/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 
+![healthy](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FGozargahAzadi%2FProxyAggregator%2Fmain%2Findex.json&query=%24.healthy&label=healthy%20configs&color=brightgreen)
+![tested](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FGozargahAzadi%2FProxyAggregator%2Fmain%2Fhealth.json&query=%24.tested&label=tested%20last%20run&color=blue)
+![passed](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FGozargahAzadi%2FProxyAggregator%2Fmain%2Fhealth.json&query=%24.passed&label=passed&color=orange)
+![last commit](https://img.shields.io/github/last-commit/GozargahAzadi/ProxyAggregator)
+
 **[📥 لینک سابسکریپشن اصلی](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/sub.txt)** ·
 [⭐ بهترین‌ها](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/best.txt) ·
 [📊 آمار زنده](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/health.json)
@@ -52,8 +57,29 @@ https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/sub.txt
 | [`all.txt`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/all.txt) / [`all_base64.txt`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/all_base64.txt) | همه کانفیگ‌های سالم این دور |
 | `protocols/<protocol>.txt` | جدا بر اساس پروتکل: [`vless`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/protocols/vless.txt)، [`vmess`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/protocols/vmess.txt)، [`trojan`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/protocols/trojan.txt)، [`shadowsocks`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/protocols/shadowsocks.txt)، [`socks`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/protocols/socks.txt)، [`reality`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/protocols/reality.txt) (هرکدام نسخه `_base64` هم دارد) |
 | `countries/<CC>.txt` | جدا بر اساس کشور سرور، مثل [`TR`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/TR.txt) ترکیه، [`AE`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/AE.txt) امارات، [`DE`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DE.txt) آلمان، [`NL`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/NL.txt) هلند (هرکدام نسخه `_base64` هم دارد) |
-| [`index.json`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/index.json) | آمار: تعداد سالم‌ها، پروتکل‌ها، کشورها |
+| [`verified/configs_base64.txt`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/verified/configs_base64.txt) | همه کانفیگ‌های سالم (verified) |
+| [`fast/configs_base64.txt`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/fast/configs_base64.txt) | ⚡ سریع‌ها: سالم + تأخیر اندازه‌گیری‌شده زیر ۸۰۰ms |
+| [`secure/configs_base64.txt`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/secure/configs_base64.txt) | 🔐 امن‌ها: سالم + TLS/Reality بدون خاموش‌کردن بررسی گواهی |
+| [`clash.yaml`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/clash.yaml) | پروفایل کامل Clash / mihomo با گروه url-test |
+| [`singbox.json`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/singbox.json) | کانفیگ کامل sing-box با گروه urltest |
+| [`index.json`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/index.json) | آمار: تعداد سالم‌ها، tierها، پروتکل‌ها، کشورها و لینک همه فایل‌ها |
 | [`health.json`](https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/health.json) | گزارش هر اجرا: سلامت منابع، تعداد تست‌شده/پاس‌شده، خطاها |
+
+**📱 روی گوشی؟** QR سابسکریپشن اصلی رو با کلاینتت اسکن کن (خود لینک رو
+رمز می‌کنه، پس همیشه تازه‌ترین لیست رو می‌گیری):
+
+<img src="assets/qr-sub.svg" width="160" alt="QR subscription"> <img src="assets/qr-best.svg" width="160" alt="QR best">
+
+**🪞 میرور jsDelivr** — فقط اگه `raw.githubusercontent.com` برات بسته‌ست،
+پیشوند لینک رو عوض کن (ممکنه تا چند ساعت عقب‌تر باشه):
+
+```
+https://cdn.jsdelivr.net/gh/GozargahAzadi/ProxyAggregator@main/sub.txt
+```
+
+**📊 داشبورد زنده:** [`docs/index.html`](docs/index.html) آمار رو مستقیم از
+`health.json` و `index.json` می‌خونه (با فعال‌کردن GitHub Pages روی
+پوشه `docs` آنلاین می‌شه).
 
 مسیرهای قدیمی (`all/configs.txt`، `top100.txt` و `protocols/*.txt`) هم
 حفظ شده‌اند تا لینک‌های قبلی نشکنند. لیست کامل کشورها توی

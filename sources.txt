@@ -3,6 +3,8 @@
 # Only publicly released configs. Dead sources are reported in health.json.
 
 # --- Upstream-tested / ranked ---
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt 9 radikal-verified
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/configs.txt 9 radikal-iran
 https://raw.githubusercontent.com/nyeinkokoaung404/V2ray-Configs/main/All_Configs_Sub.txt 8 nyeinkokoaung
 https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt 9 alirewa-sub1
 https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt 8 alirewa-sub2
