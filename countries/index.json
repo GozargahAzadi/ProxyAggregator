@@ -1,0 +1,112 @@
+{
+  "AT": {
+    "count": 2,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/AT.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/AT_base64.txt"
+  },
+  "BE": {
+    "count": 4,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/BE.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/BE_base64.txt"
+  },
+  "BG": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/BG.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/BG_base64.txt"
+  },
+  "CH": {
+    "count": 5,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/CH.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/CH_base64.txt"
+  },
+  "CZ": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/CZ.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/CZ_base64.txt"
+  },
+  "DE": {
+    "count": 12,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DE.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DE_base64.txt"
+  },
+  "DK": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DK.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/DK_base64.txt"
+  },
+  "EG": {
+    "count": 2,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/EG.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/EG_base64.txt"
+  },
+  "FI": {
+    "count": 3,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FI.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FI_base64.txt"
+  },
+  "FR": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FR.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/FR_base64.txt"
+  },
+  "GB": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/GB.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/GB_base64.txt"
+  },
+  "GR": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/GR.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/GR_base64.txt"
+  },
+  "HU": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/HU.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/HU_base64.txt"
+  },
+  "NL": {
+    "count": 3,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/NL.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/NL_base64.txt"
+  },
+  "PL": {
+    "count": 5,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/PL.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/PL_base64.txt"
+  },
+  "RO": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/RO.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/RO_base64.txt"
+  },
+  "RU": {
+    "count": 3,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/RU.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/RU_base64.txt"
+  },
+  "SA": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SA.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SA_base64.txt"
+  },
+  "SE": {
+    "count": 2,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SE.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SE_base64.txt"
+  },
+  "SK": {
+    "count": 2,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SK.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/SK_base64.txt"
+  },
+  "TM": {
+    "count": 3,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/TM.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/TM_base64.txt"
+  },
+  "UA": {
+    "count": 1,
+    "txt": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/UA.txt",
+    "base64": "https://raw.githubusercontent.com/GozargahAzadi/ProxyAggregator/main/countries/UA_base64.txt"
+  }
+}
